@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profile-card {
+    background-color:white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 2px 3px 5px gray;
+}
+.card-header {
+    text-align: center;
+    padding: 10px;
+}
+.card-header img {
+    border:5px solid black;
+    width: 100px;
+    border-radius: 50%;
+}
+.card-header h2 {
+    margin: 10px 0 5px;
+    color: #0072ff;
+}
+.card-header h4 {
+    color: darkgray;
+}
+.card-body {
+    padding: 15px;
+}
+.card-body p {
+    margin-bottom: 15px;
+}
+.highlight {
+    color: #0072ff;
+    font-weight: bold;
+}
+.hire-me {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0072ff;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+.card-footer {
+    text-align: center;
+    padding: 10px;
+}
+.card-footer a {
+    margin: 0 10px;
+    color: #0072ff;
+    text-decoration: none;
+}
+.hire-me:hover {
+    background-color: yellow;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <form action="submit" method="post">
+        <h1 style="text-align: center;">Carrer <span style="color: gray;">Path</span></h1>
+        <label for="Username">Username*</label><br>
+        <input type="text" id="username" name="Name" placeholder="Enter the name" required><br>
+        <label for="age">Age*</label><br>
+        <input type="text" id="age" name="Age" placeholder="Enter the age" required><br>
+        <label for="email">Email*</label><br>
+        <input type="email" id="email" name="Email" placeholder="Enter the email" required><br>
+        <label for="Gender">Gender</label><br>
+        <input type="radio" id="male" name="Gender" value="Male">
+        <label for="male" style="display: inline;">Male</label>
+        <input type="radio" id="female" name="Gender" value="Female">
+        <label for="female" style="display: inline;">Female</label><br>
+        <label for="adress">Adress</label><br>
+        <textarea id="username" name="Name" rows="2" placeholder="Enter address"></textarea><br>
+        <label for="district">District</label><br>
+        <select id="district" name="District">
+            <option value="Pathanamthitta">Pathanamthitta</option>
+            <option value="Palakkad">Palakkad</option>
+            <option value="TVM">TVM</option>
+            <option value="Thissur">Thissur</option>
+        </select><br>
+        <label for="language">Language known</label><br>
+        <input type="checkbox" id="Malayalam" name="Language" value="mala">
+        <i for="malayalam" style="display: inline;">Malayalam</i>
+        <input type="checkbox" id="Malayalam" name="Language" value="mala">
+        <i for="malayalam" style="display: inline;">English</i>
+        <input type="checkbox" id="Hindi" name="Language" value="mala">
+        <i for="malayalam" style="display: inline;">Hindi</i><br>
+        <label for="password">Password*</label><br>
+        <input type="password" id="password" name="Password" placeholder="Enter the password"><br>
+        <label for="repassword">Retype Password*</label><br>
+        <input type="password" id="username" name="Name" placeholder="Enter the password"><br>
+       
+        <i for="upload-cv">upload-cv<span class="required">*</span></i><br>
+        <input type="file" id="upload-cv" name="upload-cv"><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="reset">
+        <p>All *fields are required</p>
+    </form>
+</body>
+</html>
